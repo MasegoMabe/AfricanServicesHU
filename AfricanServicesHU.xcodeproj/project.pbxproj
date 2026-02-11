@@ -8,12 +8,24 @@
 
 /* Begin PBXBuildFile section */
 		B81B76572F3A0B0500FD86BA /* AfricanServicesHUApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B81B76562F3A0B0500FD86BA /* AfricanServicesHUApp.swift */; };
-		B81B76592F3A0B0500FD86BA /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B81B76582F3A0B0500FD86BA /* ContentView.swift */; };
+		B81B76592F3A0B0500FD86BA /* WelcomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B81B76582F3A0B0500FD86BA /* WelcomeView.swift */; };
 		B81B765B2F3A0B0800FD86BA /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B81B765A2F3A0B0800FD86BA /* Assets.xcassets */; };
 		B81B765E2F3A0B0800FD86BA /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B81B765D2F3A0B0800FD86BA /* Preview Assets.xcassets */; };
 		B81B76682F3A0B0800FD86BA /* AfricanServicesHUTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B81B76672F3A0B0800FD86BA /* AfricanServicesHUTests.swift */; };
 		B81B76722F3A0B0800FD86BA /* AfricanServicesHUUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B81B76712F3A0B0800FD86BA /* AfricanServicesHUUITests.swift */; };
 		B81B76742F3A0B0800FD86BA /* AfricanServicesHUUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B81B76732F3A0B0800FD86BA /* AfricanServicesHUUITestsLaunchTests.swift */; };
+		B81B76822F3A1E7000FD86BA /* UserRole.swift in Sources */ = {isa = PBXBuildFile; fileRef = B81B76812F3A1E7000FD86BA /* UserRole.swift */; };
+		B81B76842F3A1FCD00FD86BA /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = B81B76832F3A1FCD00FD86BA /* User.swift */; };
+		B81B76862F3A216100FD86BA /* ServiceProviderProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = B81B76852F3A216100FD86BA /* ServiceProviderProfile.swift */; };
+		B81B76892F3A22A400FD86BA /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B81B76882F3A22A400FD86BA /* LoginView.swift */; };
+		B81B768B2F3A237400FD86BA /* RegisterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B81B768A2F3A237400FD86BA /* RegisterView.swift */; };
+		B81B768D2F3A248200FD86BA /* RoleSelectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B81B768C2F3A248200FD86BA /* RoleSelectionView.swift */; };
+		B81B768F2F3A467100FD86BA /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = B81B768E2F3A467000FD86BA /* Theme.swift */; };
+		B81B76912F3A547100FD86BA /* ProviderRegistrationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B81B76902F3A547100FD86BA /* ProviderRegistrationView.swift */; };
+		B81B76932F3A5E8800FD86BA /* BusinessDetailsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B81B76922F3A5E8800FD86BA /* BusinessDetailsView.swift */; };
+		B833FB0F2F3D147C00B3E495 /* FormField.swift in Sources */ = {isa = PBXBuildFile; fileRef = B833FB0E2F3D147C00B3E495 /* FormField.swift */; };
+		B833FB112F3D1A3100B3E495 /* ServiceUserHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B833FB102F3D1A3100B3E495 /* ServiceUserHomeView.swift */; };
+		B833FB132F3D20BA00B3E495 /* ServiceProvidersView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B833FB122F3D20BA00B3E495 /* ServiceProvidersView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -36,7 +48,7 @@
 /* Begin PBXFileReference section */
 		B81B76532F3A0B0500FD86BA /* AfricanServicesHU.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AfricanServicesHU.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		B81B76562F3A0B0500FD86BA /* AfricanServicesHUApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AfricanServicesHUApp.swift; sourceTree = "<group>"; };
-		B81B76582F3A0B0500FD86BA /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		B81B76582F3A0B0500FD86BA /* WelcomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WelcomeView.swift; sourceTree = "<group>"; };
 		B81B765A2F3A0B0800FD86BA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		B81B765D2F3A0B0800FD86BA /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
 		B81B76632F3A0B0800FD86BA /* AfricanServicesHUTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AfricanServicesHUTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -44,6 +56,18 @@
 		B81B766D2F3A0B0800FD86BA /* AfricanServicesHUUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AfricanServicesHUUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		B81B76712F3A0B0800FD86BA /* AfricanServicesHUUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AfricanServicesHUUITests.swift; sourceTree = "<group>"; };
 		B81B76732F3A0B0800FD86BA /* AfricanServicesHUUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AfricanServicesHUUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		B81B76812F3A1E7000FD86BA /* UserRole.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserRole.swift; sourceTree = "<group>"; };
+		B81B76832F3A1FCD00FD86BA /* User.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = User.swift; sourceTree = "<group>"; };
+		B81B76852F3A216100FD86BA /* ServiceProviderProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServiceProviderProfile.swift; sourceTree = "<group>"; };
+		B81B76882F3A22A400FD86BA /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		B81B768A2F3A237400FD86BA /* RegisterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegisterView.swift; sourceTree = "<group>"; };
+		B81B768C2F3A248200FD86BA /* RoleSelectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoleSelectionView.swift; sourceTree = "<group>"; };
+		B81B768E2F3A467000FD86BA /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		B81B76902F3A547100FD86BA /* ProviderRegistrationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProviderRegistrationView.swift; sourceTree = "<group>"; };
+		B81B76922F3A5E8800FD86BA /* BusinessDetailsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BusinessDetailsView.swift; sourceTree = "<group>"; };
+		B833FB0E2F3D147C00B3E495 /* FormField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FormField.swift; sourceTree = "<group>"; };
+		B833FB102F3D1A3100B3E495 /* ServiceUserHomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServiceUserHomeView.swift; sourceTree = "<group>"; };
+		B833FB122F3D20BA00B3E495 /* ServiceProvidersView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServiceProvidersView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -74,6 +98,8 @@
 		B81B764A2F3A0B0500FD86BA = {
 			isa = PBXGroup;
 			children = (
+				B81B76872F3A226E00FD86BA /* Views */,
+				B81B76802F3A1E1E00FD86BA /* Models */,
 				B81B76552F3A0B0500FD86BA /* AfricanServicesHU */,
 				B81B76662F3A0B0800FD86BA /* AfricanServicesHUTests */,
 				B81B76702F3A0B0800FD86BA /* AfricanServicesHUUITests */,
@@ -95,7 +121,6 @@
 			isa = PBXGroup;
 			children = (
 				B81B76562F3A0B0500FD86BA /* AfricanServicesHUApp.swift */,
-				B81B76582F3A0B0500FD86BA /* ContentView.swift */,
 				B81B765A2F3A0B0800FD86BA /* Assets.xcassets */,
 				B81B765C2F3A0B0800FD86BA /* Preview Content */,
 			);
@@ -125,6 +150,33 @@
 				B81B76732F3A0B0800FD86BA /* AfricanServicesHUUITestsLaunchTests.swift */,
 			);
 			path = AfricanServicesHUUITests;
+			sourceTree = "<group>";
+		};
+		B81B76802F3A1E1E00FD86BA /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				B81B76812F3A1E7000FD86BA /* UserRole.swift */,
+				B81B76832F3A1FCD00FD86BA /* User.swift */,
+				B81B76852F3A216100FD86BA /* ServiceProviderProfile.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		B81B76872F3A226E00FD86BA /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				B81B76582F3A0B0500FD86BA /* WelcomeView.swift */,
+				B81B76882F3A22A400FD86BA /* LoginView.swift */,
+				B81B768A2F3A237400FD86BA /* RegisterView.swift */,
+				B81B768C2F3A248200FD86BA /* RoleSelectionView.swift */,
+				B81B768E2F3A467000FD86BA /* Theme.swift */,
+				B81B76902F3A547100FD86BA /* ProviderRegistrationView.swift */,
+				B81B76922F3A5E8800FD86BA /* BusinessDetailsView.swift */,
+				B833FB0E2F3D147C00B3E495 /* FormField.swift */,
+				B833FB102F3D1A3100B3E495 /* ServiceUserHomeView.swift */,
+				B833FB122F3D20BA00B3E495 /* ServiceProvidersView.swift */,
+			);
+			path = Views;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -257,8 +309,20 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				B81B76592F3A0B0500FD86BA /* ContentView.swift in Sources */,
+				B81B76912F3A547100FD86BA /* ProviderRegistrationView.swift in Sources */,
+				B81B768F2F3A467100FD86BA /* Theme.swift in Sources */,
+				B81B76892F3A22A400FD86BA /* LoginView.swift in Sources */,
+				B81B76862F3A216100FD86BA /* ServiceProviderProfile.swift in Sources */,
+				B81B76842F3A1FCD00FD86BA /* User.swift in Sources */,
+				B81B768B2F3A237400FD86BA /* RegisterView.swift in Sources */,
+				B833FB0F2F3D147C00B3E495 /* FormField.swift in Sources */,
+				B81B76822F3A1E7000FD86BA /* UserRole.swift in Sources */,
+				B81B768D2F3A248200FD86BA /* RoleSelectionView.swift in Sources */,
+				B833FB132F3D20BA00B3E495 /* ServiceProvidersView.swift in Sources */,
+				B833FB112F3D1A3100B3E495 /* ServiceUserHomeView.swift in Sources */,
+				B81B76592F3A0B0500FD86BA /* WelcomeView.swift in Sources */,
 				B81B76572F3A0B0500FD86BA /* AfricanServicesHUApp.swift in Sources */,
+				B81B76932F3A5E8800FD86BA /* BusinessDetailsView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
